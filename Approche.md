@@ -7,12 +7,50 @@
 <br/>
 
 
-## Introduction
+# TÂCHE 1 – ANALYSE SYNTAXIQUE : LA PORTÉE D’UNE NÉGATION
+
+## LA PORTÉE D’UNE NÉGATION
+( Voir fichier *negation_conversion.py* )
+
+**Étape 1**: 
+On trouve la portée en cherchant son mot de début et son mot de fin avec la méthode find_portee(doc).
+On cherche d’abord les mots négatifs de la phrase puis on trouve leur mot têtes dans l’arbre de dépendance.
+Pour chaque mot tête trouvés, on vérifie qu’il ne soit pas un mot négatif en vérifiant si son étiquette n’est pas ‘neg’ et s’il n’appartient pas à notre liste de mots négatifs pour éviter de lui mettre un préfixe NOT_ plus tard.
+Et on finit par retourner son mot de début et son mot de fin.
+
+**Étape 2**: 
+En passant à travers tous les mots d’une phrase, on regarde si le mot a un sens négatif en utilisant le POS tagging dans Spacy[1] ou bien si ce mot est dans la liste de mots négatifs que nous avons construite afin de capturer les portées négatives non détectées par Spacy.
+Liste de mots négatifs:
+
+<code>
+word_negatifs = [ "no", "No", "not", "Not", "without", "never do", "Never", "Without", "none",
+                  "None", "nothing", "Nothing", "hardly", "hardly be", "barely", "n't" ]</code>
+
+De plus, nous avons construit une liste de mots et de signes de ponctuation désignant la fin d’une portée négative afin d'identifier la terminaison d'une portée négative pour éviter les certaines erreurs de l’analyse de dépendance.
+Liste de mots et de signes de ponctuation:
+<code>
+word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." ]
+</code>
+
+
+**Étape 3**: 
+On essaie de convertir la phrase en vérifiant chaque mot de celle-ci.
+  On ne fait rien si:
+    • Le mot est dans la liste construite des mots d’arrêt de la portée négative
+    • Le mot est dans la liste des mots d’arrêt de la portée négative de l’arbre
+  On applique le préfixe NOT_au mot si:
+    • Le mot est dans la liste des mots de la portée négative de l’arbre
+  Sinon on applique le préfixe NOT_ au mot
+
+Une fois tous les mots traités, on reconstruit la phrase en ajoutant un espace devant chaque mot de la liste et on retourne cette phrase.
+
+
+## Exemples
 <br/>
 <br/>
 
 
-## Conclusion
+## Discussion
 <br/>
 <br/>
 
