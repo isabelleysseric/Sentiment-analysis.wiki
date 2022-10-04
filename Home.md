@@ -30,22 +30,22 @@
 
 ## References
 
-<p align='justify'>[0] Site web SpaCy, article “<a href="https://spacy.io/models/en#en_core_web_sm">CORE MODELS : English : en_core_web_sm</a>”.</p>
-<p align='justify'>[1] Site web SpaCy, article “Annotation Specs : Dependencies : Part-of-speech tagging”.</p>
-<p align='justify'>[2] Site web SpaCy, article “GUIDES: Linguistic Features : Dependency Parse: Visualizing dependencies”.</p>
-<p align='justify'>[3] Site web SpaCy, article “GUIDES: Linguistic Features : Dependency Parse: Navigating the parse tree”.</p>
-<p align='justify'>[4] Site web SpaCy, article “Annotation Specs : POS Tagging : Syntactic Dependency Parsing”</p>
-<p align='justify'>[7] Site web Scikit-Learn, article “Naive Bayes classifier for multinomial models”</p>
-<p align='justify'>[8] Site web Scikit-Learn, article “Logistic Regression (aka logit, MaxEnt) classifier”</p>
-<p align='justify'>[9] Site web Scikit-Learn, article “Multi-layer Perceptron classifier”</p>
-<p align='justify'>[10] Site web Scikit-Learn, article “6.2. Feature extraction”</p>
-<p align='justify'>[17] Site web Scikit-Learn, article “sklearn.feature_extraction.text.CountVectorizer.transform”</p>
-<p align='justify'>[11] Site web SpaCy, article “Annotation Specs : Named Entities : Lexical data for vocabulary”</p>
-<p align='justify'>[12] Site web Universal Dependencies, article “Universal POS tags”</p>
-<p align='justify'>[13] Site web SpaCy, article “GUIDES : Adding languages : Language data”</p>
-<p align='justify'>[14] Site web NLTK, article “SentiWordNet Interface”</p>
-<p align='justify'>[15] Site web Stack Abuse, article “Python for NLP: Creating Bag of Words Model from Scratch”</p>
-<p align='justify'>[16] Site web SpaCy, article “User guide”</p>
+<p align='justify'>[0] Site web SpaCy, article "<a href="https://spacy.io/models/en#en_core_web_sm">CORE MODELS : English : en_core_web_sm</a>".</p>
+<p align='justify'>[1] Site web SpaCy, article "<a href="https://spacy.io/api/annotation#pos-tagging">Annotation Specs : Dependencies : Part-of-speech tagging</a>".</p>
+<p align='justify'>[2] Site web SpaCy, article "<a href="https://spacy.io/usage/linguistic-features#displacy">GUIDES: Linguistic Features : Dependency Parse: Visualizing dependencies</a>".</p>
+<p align='justify'>[3] Site web SpaCy, article "<a href="https://spacy.io/usage/linguistic-features#navigating">GUIDES: Linguistic Features : Dependency Parse: Navigating the parse tree</a>".</p>
+<p align='justify'>[4] Site web SpaCy, article "<a href="https://spacy.io/api/annotation#dependency-parsing">Annotation Specs : POS Tagging : Syntactic Dependency Parsing</a>"</p>
+<p align='justify'>[7] Site web Scikit-Learn, article "<a href="https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.MultinomialNB.html?highlight=multinomialnb#sklearn.naive_bayes.MultinomialNB">Naive Bayes classifier for multinomial models</a>"</p>
+<p align='justify'>[8] Site web Scikit-Learn, article "<a href="https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression">Logistic Regression (aka logit, MaxEnt) classifier</a>"</p>
+<p align='justify'>[9] Site web Scikit-Learn, article "<a href="https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html#sklearn.neural_network.MLPClassifier">Multi-layer Perceptron classifier</a>"</p>
+<p align='justify'>[10] Site web Scikit-Learn, article "<a href="https://scikit-learn.org/stable/modules/feature_extraction.html">6.2. Feature extraction</a>"</p>
+<p align='justify'>[17] Site web Scikit-Learn, article "<a href="">sklearn.feature_extraction.text.CountVectorizer.transform</a>"</p>
+<p align='justify'>[11] Site web SpaCy, article "<a href="https://spacy.io/api/annotation#vocab-jsonl">Annotation Specs : Named Entities : Lexical data for vocabulary</a>"</p>
+<p align='justify'>[12] Site web Universal Dependencies, article "<a href="https://universaldependencies.org/u/pos/">Universal POS tags</a>"</p>
+<p align='justify'>[13] Site web SpaCy, article "<a href="https://spacy.io/usage/adding-languages#language-data">GUIDES : Adding languages : Language data</a>"</p>
+<p align='justify'>[14] Site web NLTK, article "<a href="http://www.nltk.org/howto/sentiwordnet.html">SentiWordNet Interface</a>"</p>
+<p align='justify'>[15] Site web Stack Abuse, article "<a href="https://stackabuse.com/python-for-nlp-creating-bag-of-words-model-from-scratch/">Python for NLP: Creating Bag of Words Model from Scratch</a>"</p>
+<p align='justify'>[16] Site web SpaCy, article "<a href="https://scikit-learn.org/stable/user_guide.html">User guide</a>"</p>
 
 <br/>
 <br/>
