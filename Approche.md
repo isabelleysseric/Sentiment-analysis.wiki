@@ -45,16 +45,16 @@ word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." 
 
 <p align='justify'>On essaie de convertir la phrase en vérifiant chaque mot de celle-ci.</p>
 <ul>
-On ne fait rien si:<br/>
+  On ne fait rien si:<br/>
   <ul>
     <li>Le mot est dans la liste construite des mots d’arrêt de la portée négative</li><br/>
     <li>Le mot est dans la liste des mots d’arrêt de la portée négative de l’arbre</li><br/>
   </ul>
-On applique le préfixe NOT_au mot si:<br/>
+  On applique le préfixe NOT_au mot si:<br/>
   <ul>
     <li>Le mot est dans la liste des mots de la portée négative de l’arbre</li><br/>
   </ul>
-Sinon on applique le préfixe NOT_ au mot<br/>
+  Sinon on applique le préfixe NOT_ au mot<br/>
 </ul>
 <br/>
 
