@@ -7,6 +7,12 @@
 <br/>
 
 
+## Resume
+
+<br/>
+<br/>
+
+
 ## Mise en situation
 
 <p align='justify'>PyCharm avec Python 3.7 a été utilisé pour que la librairie Spacy puisse fonctionner correctement.</p>
@@ -18,6 +24,18 @@
 <p align='justify'>Ces fichiers ont été produit avec la méthode <code>write_negated</code> qui se trouve dans le fichier <i>sentiment_analysis.py</i>. Ils se trouvent stockés dans le dossier data.</p>
 
 <p align='justify'>Aussi, il est nécessaire de télécharger le corpus de NLTK, Sentiwordnet afin que le fichier <i>sentiment_analyse.py</i> puisse fonctionner.</p>
+
+<br/>
+<br/>
+
+
+## Resultats
+
+<br/>
+<br/>
+
+
+## Discussion
 
 <br/>
 <br/>
