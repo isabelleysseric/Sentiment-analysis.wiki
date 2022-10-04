@@ -30,6 +30,11 @@
 
 
 ## Etapes
+( Voir fichier *negation_conversion.py* )
+
+- Étape 1: Trouver la portée de la phrase
+- Étape 2: Capturer la portée négative
+- Étape 3: Conversion et reconstitution de la phrase
 
 <br/>
 <br/>
