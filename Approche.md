@@ -84,39 +84,43 @@ word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." 
 
 ## Difficultes rencontrees
 
-Construire la portée négative en utilisant l’arbre de dépendance et non en utilisant une liste de mots négatifs. 
-Traiter les différents cas spéciaux qui nous menaient à faux. 
+<p align='justify'>Construire la portée négative en utilisant l’arbre de dépendance et non en utilisant une liste de mots négatifs. </p>
 
 
-Nous avons résolu ceci:
-
-• Une portée négative qui n’est pas reconnue dans l’arbre de dépendance 
-Conversion: I hardly recommend to you Abitazione Pigneto .
-Real phrase: I hardly NOT_recommend NOT_to NOT_you NOT_Abitazione NOT_Pigneto .
-
-• Les petits détails comme les signes de ponctuation à la fin d’une phrase
-Conversion: Should n't NOT_it NOT_be NOT_minor NOT_league NOT_?
-Real phrase: Should n't it be NOT_minor NOT_league ?
+<p align='justify'>Traiter les différents cas spéciaux qui nous menaient à faux. </p>
 
 
-Nous n’avons choisi (par manque de temps) de ne pas résoudre ceci:
+<p align='justify'>Nous avons résolu ceci:</p><br/>
 
-• L’application du prefixe _NOT dans certain cas n’est pas immédiatement après un mot négatif.
-Conversion: A bigger difference could hardly NOT_be NOT_imagined .
-Real phrase: A bigger difference could hardly be NOT_imagined .
+<p align='justify'>• Une portée négative qui n’est pas reconnue dans l’arbre de dépendance:</p>
+<code>Conversion: I hardly recommend to you Abitazione Pigneto .</code>
+<code>Real phrase: I hardly NOT_recommend NOT_to NOT_you NOT_Abitazione NOT_Pigneto .</code>
 
-• Des erreurs de tokenisation de Spacy:
-Conversion: I have tried for two weeks without NOT_a NOT_returned NOT_e NOT_- NOT_mail and none NOT_have NOT_come NOT_back
-Real phrase: I have tried for two weeks without NOT_a NOT_returned NOT_e-mail and none NOT_have NOT_come NOT_back
+<p align='justify'>• Les petits détails comme les signes de ponctuation à la fin d’une phrase:</p>
+<code>Conversion: Should n't NOT_it NOT_be NOT_minor NOT_league NOT_?</code>
+<code>Real phrase: Should n't it be NOT_minor NOT_league ?</code>
 
-• Une fin de portée mal détectée
-Conversion: I am barely NOT_able NOT_to NOT_stay awake while reading it .
-Real phrase: I am barely NOT_able NOT_to NOT_stay NOT_awake while reading it .
-Nous n’avons pas pu résoudre ceci:
 
-• Ajout d’un espace au début:
-Conversion: I can cook all these things without NOT_a NOT_book .
-real phrase: I can cook all these things without NOT_a NOT_book .
+<p align='justify'>Nous n’avons choisi (par manque de temps) de ne pas résoudre ceci:</p><br/>
+
+<p align='justify'>• L’application du prefixe _NOT dans certain cas n’est pas immédiatement après un mot négatif.</p>
+<code>Conversion: A bigger difference could hardly NOT_be NOT_imagined .</code>
+<code>Real phrase: A bigger difference could hardly be NOT_imagined .</code>
+
+<p align='justify'>• Des erreurs de tokenisation de Spacy:</p>
+<code>Conversion: I have tried for two weeks without NOT_a NOT_returned NOT_e NOT_- NOT_mail and none NOT_have NOT_come NOT_back</code>
+<code>Real phrase: I have tried for two weeks without NOT_a NOT_returned NOT_e-mail and none NOT_have NOT_come NOT_back</code>
+
+<p align='justify'>• Une fin de portée mal détectée:</p>
+<code>Conversion: I am barely NOT_able NOT_to NOT_stay awake while reading it .</code>
+<code>Real phrase: I am barely NOT_able NOT_to NOT_stay NOT_awake while reading it .</code>
+
+
+<p align='justify'>Nous n’avons pas pu résoudre ceci:</p><br/>
+
+<p align='justify'>• Ajout d’un espace au début:</p>
+<code>Conversion: I can cook all these things without NOT_a NOT_book .</code>
+<code>real phrase: I can cook all these things without NOT_a NOT_book .</code>
 
 
 <br/>
