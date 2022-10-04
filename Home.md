@@ -30,7 +30,7 @@
 
 ## References
 
-<p align='justify'>[0] Site web SpaCy, article “CORE MODELS : English : en_core_web_sm”.</p>
+<p align='justify'>[0] Site web SpaCy, article “[CORE MODELS : English : en_core_web_sm](https://spacy.io/models/en#en_core_web_sm)”.</p>
 <p align='justify'>[1] Site web SpaCy, article “Annotation Specs : Dependencies : Part-of-speech tagging”.</p>
 <p align='justify'>[2] Site web SpaCy, article “GUIDES: Linguistic Features : Dependency Parse: Visualizing dependencies”.</p>
 <p align='justify'>[3] Site web SpaCy, article “GUIDES: Linguistic Features : Dependency Parse: Navigating the parse tree”.</p>
