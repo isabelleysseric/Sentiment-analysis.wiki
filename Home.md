@@ -7,6 +7,14 @@
 <br/>
 
 
+## Equipe
+- Isabelle Eysseric
+- Nicolas Garde
+- David Poisson
+<br/>
+<br/>
+
+
 ## Resume
 
 <br/>
