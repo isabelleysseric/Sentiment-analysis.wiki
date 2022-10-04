@@ -95,10 +95,13 @@ word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." 
 <p align='justify'>• Une portée négative qui n’est pas reconnue dans l’arbre de dépendance:</p>
 <code>Conversion: I hardly recommend to you Abitazione Pigneto .</code>
 <code>Real phrase: I hardly NOT_recommend NOT_to NOT_you NOT_Abitazione NOT_Pigneto .</code>
+<br/>
+
 
 <p align='justify'>• Les petits détails comme les signes de ponctuation à la fin d’une phrase:</p>
 <code>Conversion: Should n't NOT_it NOT_be NOT_minor NOT_league NOT_?</code>
 <code>Real phrase: Should n't it be NOT_minor NOT_league ?</code>
+<br/>
 
 
 <p align='justify'>Nous n’avons choisi (par manque de temps) de ne pas résoudre ceci:</p><br/>
@@ -106,14 +109,17 @@ word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." 
 <p align='justify'>• L’application du prefixe _NOT dans certain cas n’est pas immédiatement après un mot négatif.</p>
 <code>Conversion: A bigger difference could hardly NOT_be NOT_imagined .</code>
 <code>Real phrase: A bigger difference could hardly be NOT_imagined .</code>
+<br/>
 
 <p align='justify'>• Des erreurs de tokenisation de Spacy:</p>
 <code>Conversion: I have tried for two weeks without NOT_a NOT_returned NOT_e NOT_- NOT_mail and none NOT_have NOT_come NOT_back</code>
 <code>Real phrase: I have tried for two weeks without NOT_a NOT_returned NOT_e-mail and none NOT_have NOT_come NOT_back</code>
+<br/>
 
 <p align='justify'>• Une fin de portée mal détectée:</p>
 <code>Conversion: I am barely NOT_able NOT_to NOT_stay awake while reading it .</code>
 <code>Real phrase: I am barely NOT_able NOT_to NOT_stay NOT_awake while reading it .</code>
+<br/>
 
 
 <p align='justify'>Nous n’avons pas pu résoudre ceci:</p><br/>
@@ -121,6 +127,7 @@ word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." 
 <p align='justify'>• Ajout d’un espace au début:</p>
 <code>Conversion: I can cook all these things without NOT_a NOT_book .</code>
 <code>real phrase: I can cook all these things without NOT_a NOT_book .</code>
+<br/>
 
 
 <br/>
