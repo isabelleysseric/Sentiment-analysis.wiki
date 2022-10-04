@@ -49,7 +49,10 @@
 
 
 ## Resultats
-
+<p align="center">
+  <img src="url" /><br/>
+  Figure: <br/>
+</p>
 <br/>
 <br/>
 
