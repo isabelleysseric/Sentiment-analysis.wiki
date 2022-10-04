@@ -7,11 +7,6 @@
 <br/>
 
 
-## Introduction
-<br/>
-<br/>
-
-
 ## Mise en situation
 
 <p align='justify'>PyCharm avec Python 3.7 a été utilisé pour que la librairie Spacy puisse fonctionner correctement.</p>
