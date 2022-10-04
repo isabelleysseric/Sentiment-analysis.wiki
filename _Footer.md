@@ -6,4 +6,4 @@
 <br/>
 <br/>
 
-**Co-équipiers**: &nbsp Isabelle Eysseric, &nbsp Nicolas Garde &nbsp et &nbsp David Poisson<br/>
+**Co-équipiers**:  Isabelle Eysseric,  Nicolas Garde  et  David Poisson<br/>
