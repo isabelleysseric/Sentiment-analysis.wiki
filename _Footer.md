@@ -5,3 +5,5 @@
 &nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
 <br/>
 <br/>
+
+**Co-équipiers**: &nbsp Isabelle Eysseric, &nbsp Nicolas Garde &nbsp et &nbsp David Poisson<br/>
