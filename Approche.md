@@ -92,42 +92,42 @@ word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." 
 
 <p align='justify'>Nous avons résolu ceci:</p><br/>
 
-<p align='justify'>• Une portée négative qui n’est pas reconnue dans l’arbre de dépendance:</p>
+<p align='justify'>• Une portée négative qui n’est pas reconnue dans l’arbre de dépendance:
 <code>Conversion: I hardly recommend to you Abitazione Pigneto .</code><br/>
 <code>Real phrase: I hardly NOT_recommend NOT_to NOT_you NOT_Abitazione NOT_Pigneto .</code><br/>
-<br/>
+</p><br/>
 
 
-<p align='justify'>• Les petits détails comme les signes de ponctuation à la fin d’une phrase:</p>
+<p align='justify'>• Les petits détails comme les signes de ponctuation à la fin d’une phrase:
 <code>Conversion: Should n't NOT_it NOT_be NOT_minor NOT_league NOT_?</code><br/>
 <code>Real phrase: Should n't it be NOT_minor NOT_league ?</code><br/>
-<br/>
+</p><br/>
 
 
 <p align='justify'>Nous n’avons choisi (par manque de temps) de ne pas résoudre ceci:</p><br/>
 
-<p align='justify'>• L’application du prefixe _NOT dans certain cas n’est pas immédiatement après un mot négatif.</p>
+<p align='justify'>• L’application du prefixe _NOT dans certain cas n’est pas immédiatement après un mot négatif.
 <code>Conversion: A bigger difference could hardly NOT_be NOT_imagined .</code><br/>
 <code>Real phrase: A bigger difference could hardly be NOT_imagined .</code><br/>
-<br/>
+</p><br/>
 
-<p align='justify'>• Des erreurs de tokenisation de Spacy:</p>
+<p align='justify'>• Des erreurs de tokenisation de Spacy:
 <code>Conversion: I have tried for two weeks without NOT_a NOT_returned NOT_e NOT_- NOT_mail and none NOT_have NOT_come NOT_back</code><br/>
 <code>Real phrase: I have tried for two weeks without NOT_a NOT_returned NOT_e-mail and none NOT_have NOT_come NOT_back</code><br/>
-<br/>
+</p><br/>
 
-<p align='justify'>• Une fin de portée mal détectée:</p>
+<p align='justify'>• Une fin de portée mal détectée:
 <code>Conversion: I am barely NOT_able NOT_to NOT_stay awake while reading it .</code><br/>
 <code>Real phrase: I am barely NOT_able NOT_to NOT_stay NOT_awake while reading it .</code><br/>
-<br/>
+</p><br/>
 
 
 <p align='justify'>Nous n’avons pas pu résoudre ceci:</p><br/>
 
-<p align='justify'>• Ajout d’un espace au début:</p>
+<p align='justify'>• Ajout d’un espace au début:
 <code>Conversion: I can cook all these things without NOT_a NOT_book .</code><br/>
 <code>real phrase: I can cook all these things without NOT_a NOT_book .</code><br/>
-<br/>
+</p><br/>
 
 
 <br/>
