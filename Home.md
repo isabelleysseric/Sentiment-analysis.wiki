@@ -18,11 +18,11 @@
 
 <p align='justify'>Nous avons écrit 2 méthodes pour convertir les phrases: une qui écrit le dataset avec children/head (1h) et l'autre sans (20 minutes).</p>
 
-<p align='justify'>En accord avec le professeur Luc Lamontagne, pour que la tache 3 aille plus rapidement, nous avons écrit les phrases converties de la méthode utilisant l’arbre de dépendance du fichier *negation_conversion.py* dans des fichiers texte.</p>
+<p align='justify'>En accord avec le professeur Luc Lamontagne, pour que la tache 3 aille plus rapidement, nous avons écrit les phrases converties de la méthode utilisant l’arbre de dépendance du fichier <i>negation_conversion.py</i> dans des fichiers texte.</p>
 
-<p align='justify'>Ces fichiers ont été produit avec la méthode <code>write_negated</code> qui se trouve dans le fichier *sentiment_analysis.py*. Ils se trouvent stockés dans le dossier data.</p>
+<p align='justify'>Ces fichiers ont été produit avec la méthode <code>write_negated</code> qui se trouve dans le fichier <i>sentiment_analysis.py</i>. Ils se trouvent stockés dans le dossier data.</p>
 
-<p align='justify'>Aussi, il est nécessaire de télécharger le corpus de NLTK, Sentiwordnet afin que le fichier *sentiment_analyse.py* puisse fonctionner.</p>
+<p align='justify'>Aussi, il est nécessaire de télécharger le corpus de NLTK, Sentiwordnet afin que le fichier <i>sentiment_analyse.py</i> puisse fonctionner.</p>
 
 <br/>
 <br/>
