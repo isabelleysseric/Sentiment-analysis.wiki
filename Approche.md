@@ -69,6 +69,7 @@ word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." 
 ( Voir ANNEXE 1 – Résultats de la tâche 1 )
 <br/>
 
+
 <p align='justify'>A l’aide de displaCy nous avons pu afficher l’arbre de dépendance pour chacune des phrases afin de pouvoir les étudier[2].</p>
 <br/>
 
