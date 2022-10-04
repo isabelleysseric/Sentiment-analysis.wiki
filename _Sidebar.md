@@ -1,10 +1,10 @@
 **Wiki**
 
 * [Home](https://github.com/isabelleysseric/Sentiment-analysis/wiki)
-    * [Resume](https://github.com/isabelleysseric/Sentiment-analysis/wiki#resume)
+    * [Résumé](https://github.com/isabelleysseric/Sentiment-analysis/wiki#resume)
     * [Mise en situation](https://github.com/isabelleysseric/Sentiment-analysis/wiki#mise-en-situation)
-    * [Etapes](https://github.com/isabelleysseric/Sentiment-analysis/wiki#etapes)
-    * [Resultats](https://github.com/isabelleysseric/Sentiment-analysis/wiki#resultats)
+    * [Étapes](https://github.com/isabelleysseric/Sentiment-analysis/wiki#etapes)
+    * [Résultats](https://github.com/isabelleysseric/Sentiment-analysis/wiki#resultats)
     * [Discussion](https://github.com/isabelleysseric/Sentiment-analysis/wiki#discussion)
     * [Références](https://github.com/isabelleysseric/Sentiment-analysis/wiki#references)
 
