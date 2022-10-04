@@ -34,7 +34,7 @@ Liste de mots et de signes de ponctuation:
 
 <code>
 word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." ]
-</code>
+</code>  
 
 
 **Étape 3**: 
