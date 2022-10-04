@@ -7,4 +7,19 @@
 <br/>
 
 
-Welcome to the Sentiment-analysis wiki!
+## Introduction
+<br/>
+<br/>
+
+
+## Resultats
+<br/>
+<br/>
+
+
+## References
+<br/>
+<br/>
+
+
+
