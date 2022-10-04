@@ -1,7 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/isabelleysseric/Sentiment-analysis/wiki)
-    * [resume](https://github.com/isabelleysseric/Sentiment-analysis/wiki#resume)
+    * [Resume](https://github.com/isabelleysseric/Sentiment-analysis/wiki#resume)
     * [Mise en situation](https://github.com/isabelleysseric/Sentiment-analysis/wiki#mise-en-situation)
     * [Etapes](https://github.com/isabelleysseric/Sentiment-analysis/wiki#etapes)
     * [Resultats](https://github.com/isabelleysseric/Sentiment-analysis/wiki#resultats)
