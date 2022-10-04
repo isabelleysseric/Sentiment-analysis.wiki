@@ -7,27 +7,40 @@
 <br/>
 
 
-## Partie 1: Expérimentation avec les mots tels qu’ils apparaissent dans le texte
+## Partie 1: Experimentation avec les mots tels qu’ils apparaissent dans le texte
+( Voir fichier sentiment_analysis.py et ANNEXE 4 – Résultats de la tâche 3 )
+
 <br/>
 <br/>
 
 
-## Partie 2: Expérimentation après conversion de la portée d’une négation
+## Partie 2: Experimentation apres conversion de la portee d’une negation
+( Voir fichier sentiment_analysis.py )
+
 <br/>
 <br/>
 
 
 ## Comparaison des algorithmes d’apprentissage
+( Voir ANNEXE 3 – Résultats de la tâche 2 et 3 – Tests et Analyse )
+
 <br/>
 <br/>
 
 
-## Analyse globale des résultats
+## Analyse globale des resultats
+( Voir ANNEXE 4 – Résultats de la tâche 3 )
+
 <br/>
 <br/>
 
 
-# Difficultés rencontrées
+# Difficultes rencontrees
+<br/>
+<br/>
+
+
+# Annexes
 <br/>
 <br/>
 
