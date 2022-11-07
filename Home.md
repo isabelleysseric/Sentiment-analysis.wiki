@@ -1,3 +1,5 @@
+# Analyse de sentiments
+
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Sentiment-analysis">Sentiment-analysis</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/Sentiment-analysis/wiki">Sentiment-analysis</a> (Wiki)<br/>
@@ -10,9 +12,9 @@
 
 
 ## Equipe
-- Isabelle Eysseric
-- Nicolas Garde
+- [Isabelle Eysseric](https://github.com/isabelleysseric)
 - David Poisson
+- Nicolas Garde
 <br/>
 <br/>
 
