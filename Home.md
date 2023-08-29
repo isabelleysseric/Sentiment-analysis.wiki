@@ -1,4 +1,4 @@
-# Analyse de sentiments
+# Analyse de sentiments pour commerce électronique
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Sentiment-analysis">Sentiment-analysis</a> (GitHub)
