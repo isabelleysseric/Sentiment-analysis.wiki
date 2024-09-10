@@ -49,13 +49,13 @@
 
 
 ## Part 1: Experimentation with words as they appear in the text
-( See sentiment_analysis.py file and APPENDIX 4 – Results of task 3 )
+( See [sentiment_analysis.py](https://github.com/isabelleysseric/Sentiment-analysis/blob/main/code/sentiment_analysis.py) file and APPENDIX 4 – Results of task 3 )
 
 <br/>
 <br/>
 
 ## Part 2: Experimentation after conversion of the scope of a negation
-( See sentiment_analysis.py file )
+( See [sentiment_analysis.py](https://github.com/isabelleysseric/Sentiment-analysis/blob/main/code/sentiment_analysis.py) file )
 
 <br/>
 <br/>
