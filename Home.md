@@ -1,4 +1,8 @@
-# Sentiment Analysis for E-Commerce
+<h1 align="center">Sentiment Analysis for E-Commerce</h1>
+
+<p align="center">  
+  <img src="https://github.com/isabelleysseric/Sentiment-analysis/blob/main/images/analyse_sentiment_tache1_ex1.png" alt="Sentiment-analysis image"
+</p>
 
 <h2 align="center">    
 
