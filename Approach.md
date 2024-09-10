@@ -49,127 +49,120 @@
 <br>
 
 
-# TÂCHE 1 – ANALYSE SYNTAXIQUE : LA PORTÉE D’UNE NÉGATION
+# TASK 1 – SYNTAX ANALYSIS: THE SCOPE OF A NEGATION
 
-## LA PORTÉE D’UNE NÉGATION
-( Voir fichier *negation_conversion.py* )
+## THE SCOPE OF A NEGATION
+( See file [negation_conversion.py](https://github.com/isabelleysseric/Sentiment-analysis/blob/main/images/analyse_sentiment_tache1_ex1.png) )
 <br/>
 
-
-**Étape 1**: 
-<p align='justify'>On trouve la portée en cherchant son mot de début et son mot de fin avec la méthode find_portee(doc).
-On cherche d’abord les mots négatifs de la phrase puis on trouve leur mot têtes dans l’arbre de dépendance.
-Pour chaque mot tête trouvés, on vérifie qu’il ne soit pas un mot négatif en vérifiant si son étiquette n’est pas ‘neg’ et s’il n’appartient pas à notre liste de mots négatifs pour éviter de lui mettre un préfixe NOT_ plus tard.
-Et on finit par retourner son mot de début et son mot de fin. </p>
-<br/> 
+**Step 1**:
+<p align='justify'>We find the scope by searching for its start word and its end word with the find_portee(doc) method.
+We first search for the negative words in the sentence and then find their head words in the dependency tree.
+For each head word found, we check that it is not a negative word by checking if its label is not ‘neg’ and if it does not belong to our list of negative words to avoid giving it a NOT_ prefix later.
+And we end by returning its start word and its end word. </p>
+<br/>
 <br/>
 
+**Step 2**:
+<p align='justify'>Going through all the words in a sentence, we look to see if the word has a negative meaning using POS tagging in Spacy[1] or if this word is in the negative word list that we built in order to capture negative scopes not detected by Spacy. </p>
 
-**Étape 2**: 
-<p align='justify'>En passant à travers tous les mots d’une phrase, on regarde si le mot a un sens négatif en utilisant le POS tagging dans Spacy[1] ou bien si ce mot est dans la liste de mots négatifs que nous avons construite afin de capturer les portées négatives non détectées par Spacy.  </p>
-
-<p align='justify'>Liste de mots négatifs:<br/>
+<p align='justify'>List of negative words:<br/>
 <code>
 word_negatifs = [ "no", "No", "not", "Not", "without", "never do", "Never", "Without", "none", "None", "nothing", "Nothing", "hardly", "hardly be", "barely", "n't" ]
 </code>
 </p>
 <br/>
-<p align='justify'>De plus, nous avons construit une liste de mots et de signes de ponctuation désignant la fin d’une portée négative afin d'identifier la terminaison d'une portée négative pour éviter les certaines erreurs de l’analyse de dépendance.</p>  
+<p align='justify'>In addition, we have constructed a list of words and punctuation marks designating the end of a negative scope in order to identify the end of a negative scope to avoid certain errors in dependency analysis.</p>
 
-<p align='justify'>Liste de mots et de signes de ponctuation:<br/>
+<p align='justify'>List of words and punctuation marks:<br/>
 <code>
 word_portee = [ "but", "as","liked","even", "which", "and", "while", "why", "." ]
-</code>  
+</code>
 </p>
 <br/>
 <br/>
 
+**Step 3**:
 
-**Étape 3**: 
-
-<p align='justify'>On essaie de convertir la phrase en vérifiant chaque mot de celle-ci.</p>
+<p align='justify'>We try to convert the sentence by checking each word in it.</p>
 <ul>
-  <li>On ne fait rien si:</li><br/>
-  <ul>
-    <li>Le mot est dans la liste construite des mots d’arrêt de la portée négative</li><br/>
-    <li>Le mot est dans la liste des mots d’arrêt de la portée négative de l’arbre</li><br/>
-  </ul>
-  <li>On applique le préfixe NOT_au mot si:</li><br/>
-  <ul>
-    <li>Le mot est dans la liste des mots de la portée négative de l’arbre</li><br/>
-  </ul>
-  <li>Sinon on applique le préfixe NOT_ au mot</li><br/>
+<li>We do nothing if:</li><br/>
+<ul>
+<li>The word is in the constructed list of stop words of the negative scope</li><br/>
+<li>The word is in the list of stop words of the negative scope of the tree</li><br/>
+</ul>
+<li>We apply the NOT_ prefix to the word if:</li><br/>
+<ul>
+<li>The word is in the list of words of the negative scope of the tree</li><br/>
+</ul>
+<li>Otherwise we apply the NOT_ prefix to the word</li><br/>
 </ul>
 <br/>
 
-<p align='justify'>Une fois tous les mots traités, on reconstruit la phrase en ajoutant un espace devant chaque mot de la liste et on retourne cette phrase.</p>
+<p align='justify'>Once all the words have been processed, we reconstructs the sentence by adding a space in front of each word in the list and returns this sentence.</p>
+<br/>
+<br/>
+
+## Examples
+( See APPENDIX 1 – Results of task 1 )
+<br/>
+
+<p align='justify'>Using displaCy we were able to display the dependency tree for each of the sentences in order to study them[2].</p>
+<br/>
+
+<p align='justify'>This sentence has two negative staves, one that begins with the word “no” and ends with a comma and the other begins with “not” and ends with a period.</p>
+<br/>
+
+<p align='justify'>This negative stave begins at the beginning of the sequence and ends with a comma.</p>
+
 <br/>
 <br/>
 
 
-## Exemples
-( Voir ANNEXE 1 – Résultats de la tâche 1 )
-<br/>
+## Difficulties encountered
 
+<p align='justify'>Build the negative scope using the dependency tree and not using a list of negative words.</p>
+<br>
 
-<p align='justify'>A l’aide de displaCy nous avons pu afficher l’arbre de dépendance pour chacune des phrases afin de pouvoir les étudier[2].</p>
-<br/>
+<p align='justify'>Handle the various special cases that led us to false.</p>
+<br>
+<br>
 
-<p align='justify'>Cette phrase a deux portées négatives, une qui commence par le mot “no” et se finit avec une virgule et l’autre débute par “not” et fini par un point.</p>
-<br/>
+<p align='justify'><b>We fixed this</b>:</p><br/>
 
-<p align='justify'>Cette portée négative commence dès le début de la séquence et se finit avec une virgule.</p>
-
-
-<br/>
-<br/>
-
-
-## Difficultes rencontrees
-
-<p align='justify'>Construire la portée négative en utilisant l’arbre de dépendance et non en utilisant une liste de mots négatifs. </p>
-<br/>
-
-<p align='justify'>Traiter les différents cas spéciaux qui nous menaient à faux. </p>
-<br/>
-<br/>
-
-<p align='justify'><b>Nous avons résolu ceci</b>:</p><br/>
-
-<p align='justify'>• Une portée négative qui n’est pas reconnue dans l’arbre de dépendance:<br/>
+<p align='justify'>• A negative scope that is not recognized in the dependency tree:<br>
 <code>Conversion: I hardly recommend to you Abitazione Pigneto .</code><br/>
-<code>Real phrase: I hardly NOT_recommend NOT_to NOT_you NOT_Abitazione NOT_Pigneto .</code><br/>
-</p><br/>
+<code>Real phrase: I hardly NOT_recommend NOT_to NOT_you NOT_Abitazione NOT_Pigneto .</code><br>
+</p><br>
 
 
-<p align='justify'>• Les petits détails comme les signes de ponctuation à la fin d’une phrase:<br/>
+<p align='justify'>• Small details like punctuation marks at the end of a sentence :<br>
 <code>Conversion: Should n't NOT_it NOT_be NOT_minor NOT_league NOT_?</code><br/>
-<code>Real phrase: Should n't it be NOT_minor NOT_league ?</code><br/>
-</p><br/>
-<br/>
+<code>Real phrase: Should n't it be NOT_minor NOT_league ?</code><br>
+</p><br><br>
 
-<p align='justify'><b>Nous n’avons choisi (par manque de temps) de ne pas résoudre ceci</b>:</p><br/>
+<p align='justify'><b>We chose (due to lack of time) not to resolve this</b>:</p><br/>
 
-<p align='justify'>• L’application du prefixe _NOT dans certain cas n’est pas immédiatement après un mot négatif.<br/>
+<p align='justify'>• The application of the _NOT prefix in some cases is not immediately after a negative word.<br/>
 <code>Conversion: A bigger difference could hardly NOT_be NOT_imagined .</code><br/>
 <code>Real phrase: A bigger difference could hardly be NOT_imagined .</code><br/>
 </p><br/>
 
-<p align='justify'>• Des erreurs de tokenisation de Spacy:<br/>
+<p align='justify'>• Spacy tokenization errors:<br/>
 <code>Conversion: I have tried for two weeks without NOT_a NOT_returned NOT_e NOT_- NOT_mail and none NOT_have NOT_come NOT_back</code><br/>
 <code>Real phrase: I have tried for two weeks without NOT_a NOT_returned NOT_e-mail and none NOT_have NOT_come NOT_back</code><br/>
 </p><br/>
 
-<p align='justify'>• Une fin de portée mal détectée:<br/>
+<p align='justify'>• A poorly detected end of range:<br/>
 <code>Conversion: I am barely NOT_able NOT_to NOT_stay awake while reading it .</code><br/>
 <code>Real phrase: I am barely NOT_able NOT_to NOT_stay NOT_awake while reading it .</code><br/>
 </p><br/>
 <br/>
 
 
-<p align='justify'><b>Nous n’avons pas pu résoudre ceci</b>:</p><br/>
+<p align='justify'><b>We could not solve this</b>:</p><br/>
 
-<p align='justify'>• Ajout d’un espace au début:<br/>
+<p align='justify'>• Adding a space at the beginning::<br/>
 <code>Conversion: I can cook all these things without NOT_a NOT_book .</code><br/>
 <code>real phrase: I can cook all these things without NOT_a NOT_book .</code><br/>
 </p><br/>
