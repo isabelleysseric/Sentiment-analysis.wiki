@@ -9,9 +9,15 @@
     * [Références](https://github.com/isabelleysseric/Sentiment-analysis/wiki#references)
 
 
-**Dossiers**
+**Sentiment Analysis**
 
 * [Approach](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Approach)
 * [Methodology](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Methodology)
 * [Experimentation](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Experimentation)
+
+
+**Folders**
+
+* [Text Classification](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Text-classification)
+* [Syntactic Analysis](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Syntactic-Analysis)
 
