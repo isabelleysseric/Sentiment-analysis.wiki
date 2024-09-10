@@ -48,49 +48,41 @@
 <br>
 
 
-# TÂCHE 2 – CLASSIFICATION DE TEXTES : ANALYSE DE SENTIMENT 1
+# TASK 2 – TEXT CLASSIFICATION: SENTIMENT ANALYSIS 1
 <br/>
 <br/>
 
-
-##  Partie 1: Évaluation d’un analyseur de sentiment construit avec 6 attributs
-( Voir fichier sentiment_analysis.py et Annexe 2- Résultat de la tâche 2 – Partie 1, 2 et 3 )
-
-<br/>
-<br/>
-
-
-## Partie 2: Représentation de texte seulement à partir de quelques attributs
-( Voir fichier sentiment_analysis.py et Annexe 2- Résultat de la tâche 2 – Partie 1 et 2 )
-
+## Part 1: Evaluation of a sentiment analyzer built with 6 attributes
+( See file [sentiment_analysis.py](https://github.com/isabelleysseric/Sentiment-analysis/blob/main/images/analyse_sentiment_tache1_ex1.png) and Appendix 2- Result of task 2 – Part 1, 2 and 3 )
 
 <br/>
 <br/>
 
-## Partie 3: Représentation de texte à partir de tous les attributs combinés
-( Voir fichier sentiment_analysis.py )
+## Part 2: Representation of text only from some attributes
+( See file [sentiment_analysis.py](https://github.com/isabelleysseric/Sentiment-analysis/blob/main/images/analyse_sentiment_tache1_ex1.png) and Appendix 2- Result of task 2 – Part 1 and 2 )
 
 <br/>
 <br/>
 
+## Part 3: Representation of text from all attributes combined
+( See file [sentiment_analysis.py](https://github.com/isabelleysseric/Sentiment-analysis/blob/main/images/analyse_sentiment_tache1_ex1.png) )
 
-## Comparaison des algorithmes d’apprentissage
-( Voir ANNEXE 3 – Résultats de la tâche 2 et 3 – Tests et Analyse )
 <br/>
 <br/>
 
-
-# Difficultes rencontrees
+## Comparison of learning algorithms
+( See APPENDIX 3 – Results of task 2 and 3 – Tests and Analysis )
 <br/>
 <br/>
 
+# Difficulties encountered
+<br/>
+<br/>
 
 # Annexes
 <br/>
 <br/>
 
-
 # References
 <br/>
 <br/>
-
