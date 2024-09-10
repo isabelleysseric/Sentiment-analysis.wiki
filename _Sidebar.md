@@ -11,7 +11,7 @@
 
 **Dossiers**
 
-* [Approche](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Approche)
-* [Methodologie](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Methodologie)
+* [Approach](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Approach)
+* [Methodology](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Methodology)
 * [Experimentation](https://github.com/isabelleysseric/Sentiment-analysis/wiki/Experimentation)
 
