@@ -17,7 +17,7 @@
   </a>
 
   <!-- Wiki Project -->
-  <a href="https://github.com/isabelleysseric/Image-search-engine/wiki/">
+  <a href="https://github.com/isabelleysseric//Sentiment-analysis/wiki/">
     <img src="https://img.shields.io/badge/Wiki-Sentiment_analysis-green?style=for-the-badge&logo={Sentiment-analysis}&logoColor=white" >
   </a><br>
     
