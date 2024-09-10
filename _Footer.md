@@ -42,9 +42,7 @@
   <!-- Gazebo Sim -->
   <a href="https://hub.docker.com/u/isabelleysseric">
     <img src="https://img.shields.io/badge/Gazebo_Sim-orange?style=for-the-badge&logo={gazebosim}&logoColor=#2496ed" >
-  </a><br/><br/><br/>
-
-  <b>Co-équipiers</b>:  Isabelle Eysseric,  Nicolas Garde  et  David Poisson<br/>
+  </a>
   
 </h2>
 <br>
